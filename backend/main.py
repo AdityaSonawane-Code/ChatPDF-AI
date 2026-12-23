@@ -52,11 +52,10 @@ app = FastAPI(
     version="1.0.0",
 )
 
-app.add_middleware(
-    CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        "https://chatpdf-ai-black.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
